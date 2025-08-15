@@ -1,0 +1,16 @@
+name: gomodfs
+id: ari:cloud:compass:89436501-45fd-498f-9c7c-b0db10b968cb:component/d819e7ce-7ec1-48ae-b718-cb3459fc6e06/c77023a9-8066-496e-9dbc-8d6b7c625b21
+description: GOMODCACHE Go module cache FUSE filesystem
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/spyderorg/gomodfs
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
